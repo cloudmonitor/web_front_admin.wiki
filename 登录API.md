@@ -3,7 +3,7 @@
 
 请求URL: `v1.0/admin/login`
 
-URL路径参数(包括`?detail=1`)：无
+URL路径参数：无
 
 
 POST请求参数： 
