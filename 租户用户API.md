@@ -73,3 +73,21 @@ POST请求参数（json类型）：
   }
 }
 ```
+
+#### 3、删除租户
+请求类型： `GET`
+
+请求URL: `/v1.0/admin/delete/tenant/<tenant_id>`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明| 
+| :-------- | --------:| :------: |
+| tenant_id|   String|  租户id|
+| token |   String|  用户认证token|
+
+POST请求参数（json类型）：无
+
+返回数据：
+
+说明：返回删除成功状态码 `204`代表删除成功
