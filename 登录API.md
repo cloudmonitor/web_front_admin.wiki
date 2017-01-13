@@ -1,7 +1,7 @@
 ### 超级管理员登录API
 请求类型： `POST`
 
-请求URL: `v1.0/admin/login`
+请求URL: `/v1.0/admin/login`
 
 URL路径参数：无
 
