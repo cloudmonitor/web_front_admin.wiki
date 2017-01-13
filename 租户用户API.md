@@ -4,7 +4,11 @@
 
 请求URL: `/v1.0/admin/tenants`
 
-URL路径参数：无
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token |   String|  用户认证token|
 
 返回数据：
 
@@ -31,4 +35,41 @@ URL路径参数：无
   ]
 }
 ```
+
+#### 2、创建租户
+请求类型： `POST`
+
+请求URL: `/v1.0/admin/create/tenant`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token |   String|  用户认证token|
+
+POST请求参数（json类型）：
+
+```json
+{
+    "tenant": {
+        "name": "test01",
+        "description": "A description ...",
+        "enabled": true
+    }
+}
+```
+
+返回数据：
+
+说明：返回创建的租户信息
+
+```json
+{
+  "tenant": {
+    "enabled": true,
+    "description": "A description ...",
+    "name": "test01",
+    "id": "676d2619d151466e9d1da24b37a61e74"
+  }
+}
 ```
