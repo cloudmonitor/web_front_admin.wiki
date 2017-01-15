@@ -51,10 +51,12 @@ POST请求参数（json类型）：
 
 ```json
 {
-    "tenant": {
-        "name": "test01",
-        "description": "A description ...",
-        "enabled": true
+    "user": {
+        "email": "new-user@example.com",
+        "password": "123456",
+        "enabled": true,
+        "name": "new-user",
+        "tenantId": "40429f980fac419bbfec372a5607c154"
     }
 }
 ```
