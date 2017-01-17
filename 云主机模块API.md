@@ -1,13 +1,12 @@
 #### 获取所有云主机api
 请求类型： `GET`
 
-请求URL: `/v1.0/admin/all_instances/<tenant_id>`
+请求URL: `/v1.0/admin/all_instances`
 
 URL路径参数：
 
 | 名称   |     字段类型 |    说明|
 | :-------- | --------:| :------: |
-| tenant_id|   String|  超级管理员租户ID|
 | token|   string|  用户token|
 
 返回数据：
