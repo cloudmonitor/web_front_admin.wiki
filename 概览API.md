@@ -1,20 +1,20 @@
-`请求URL：/abstract/<token_id>/<tenant_id>/<start_time>/<stop_time> `
+### 概览模块API
+#### 获取超级管理员的概要信息
+请求类型： `GET`
 
-参数信息：
-`
- token_id:超级管理的ID
- tenant_id:超级管理员的租户ID
- start_time：监控的开始时间
- stop:监控的结束时间
-`
+请求URL: `/v1.0/admin/abstract`
 
-功能：获取概要信息
+URL路径参数：
 
-请求方式：GET
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token |   String|  超级管理员认证token|
 
-返回值实例：
-`
+返回数据：
 
+说明：返回概要信息
+
+```json
 {
 
   "tenant_usages": [
@@ -66,4 +66,4 @@
     }
   ]
 }
-`
+```
