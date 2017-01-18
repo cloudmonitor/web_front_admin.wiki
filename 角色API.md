@@ -1,0 +1,33 @@
+#### 1、获取所有角色
+请求类型： `GET`
+
+请求URL: `/v1.0/admin/roles`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token|   String|  用户token|
+
+返回数据：
+
+说明：返回所有角色
+
+```json
+{
+    "roles":[
+        {
+            "id":"0107917c8f0943c7aec85a400af57443",
+            "name":"user"
+        },
+        {
+            "id":"9fe2ff9ee4384b1894a90878d3e92bab",
+            "name":"_member_"
+        },
+        {
+            "id":"ecf3f10fe67a4f70905b5d79135e44dc",
+            "name":"admin"
+        }
+    ]
+}
+```
