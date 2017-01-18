@@ -46,17 +46,18 @@ URL路径参数：
 | 名称   |     字段类型 |    说明|
 | :-------- | --------:| :------: |
 | token |   String|  用户认证token|
+|role_id| String| 角色id|
 
 POST请求参数（json类型）：
 
 ```json
 {
     "user": {
-        "email": "new-user@example.com",
+        "email": "newuser@example.com",
         "password": "123456",
         "enabled": true,
-        "name": "new-user",
-        "tenantId": "40429f980fac419bbfec372a5607c154"
+        "name": "newuser",
+        "tenantId": "fab30037b2d54be484520cd16722f63c"
     }
 }
 ```
@@ -67,11 +68,13 @@ POST请求参数（json类型）：
 
 ```json
 {
-  "tenant": {
+  "user": {
+    "username": "newuser",
+    "name": "newuser",
+    "id": "92f8f36178324d37ba35ecd5dcb9dae9",
     "enabled": true,
-    "description": "A description ...",
-    "name": "test01",
-    "id": "676d2619d151466e9d1da24b37a61e74"
+    "email": "newuser@example.com",
+    "tenantId": "fab30037b2d54be484520cd16722f63c"
   }
 }
 ```
