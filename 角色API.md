@@ -31,3 +31,30 @@ URL路径参数：
     ]
 }
 ```
+
+#### 2、给租户用户授予角色
+请求类型： `GET`
+
+请求URL: `/v1.0/admin/tenants/<tenant_id>/users/<user_id>/roles/<role_id>`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| tenant_id|   String|  租户ID|
+| user_id|   String|  用户ID|
+| role_id|   String|  角色ID|
+
+
+返回数据：
+
+说明：返回授权上的角色信息
+
+```json
+{
+  "role": {
+    "id": "0107917c8f0943c7aec85a400af57443",
+    "name": "user"
+  }
+}
+```
