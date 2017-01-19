@@ -207,7 +207,13 @@ URL路径参数：
       "name": "user01",
       "id": "b3316fd36b58436aa035bf3844deb768",
       "enabled": true,
-      "email": null
+      "email": null,
+      "roles":[
+          {
+              "id":"ecf3f10fe67a4f70905b5d79135e44dc",
+              "name":"admin"
+          }
+       ]
     }
   ]
 }
