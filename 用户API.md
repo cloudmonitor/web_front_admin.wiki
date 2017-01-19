@@ -183,3 +183,32 @@ POST请求参数（json类型）：
 }
 ```
 
+#### 6、获取租户的所有用户API
+请求类型： `GET`
+
+请求URL: `/v1.0/admin/tenants/<tenant_id>/users`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token |   String|  用户认证token|
+| tenant_id|   String|  租户id|
+
+返回数据：
+
+说明：返回租户下所有用户信息
+
+```json
+{
+  "users": [
+    {
+      "username": "user01",
+      "name": "user01",
+      "id": "b3316fd36b58436aa035bf3844deb768",
+      "enabled": true,
+      "email": null
+    }
+  ]
+}
+```
