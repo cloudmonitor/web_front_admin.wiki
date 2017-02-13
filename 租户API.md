@@ -133,10 +133,10 @@ POST请求参数（json类型）：
 }
 ```
 
-#### 5、获取租户配额信息
+#### 5、获取租户基本配额信息
 请求类型： `GET`
 
-请求URL: `/v1.0/admin/tenant/<tenant_id>/quota`
+请求URL: `/v1.0/admin/tenant/<tenant_id>/basic_quota`
 
 URL路径参数：
 
@@ -175,7 +175,7 @@ URL路径参数：
 #### 6、更新租户配额信息
 请求类型： `POST`
 
-请求URL: `/v1.0/admin/update/tenant/<tenant_id>/quota`
+请求URL: `/v1.0/admin/update/tenant/<tenant_id>/basic_quota`
 
 URL路径参数：
 
