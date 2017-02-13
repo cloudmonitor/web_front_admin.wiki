@@ -172,7 +172,7 @@ URL路径参数：
 }
 ```
 
-#### 6、更新租户配额信息
+#### 6、更新租户基本配额信息
 请求类型： `POST`
 
 请求URL: `/v1.0/admin/update/tenant/<tenant_id>/basic_quota`
@@ -230,6 +230,83 @@ POST请求参数（json类型）：
     "id": "676d2619d151466e9d1da24b37a61e74",
     "security_groups": 10
   }
+}
+```
+
+#### 7、获取租户网络配额信息
+请求类型： `GET`
+
+请求URL: `/v1.0/admin/tenant/<tenant_id>/neutron_quota`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| tenant_id|   String|  租户id|
+| token |   String|  用户认证token|
+
+
+返回数据：
+
+说明：返回租户网络配额信息
+
+```json
+{
+    "quota":{
+        "subnet":10,
+        "network":10,
+        "floatingip":50,
+        "security_group_rule":100,
+        "security_group":10,
+        "router":10,
+        "port":50
+    }
+}
+```
+
+#### 6、更新租户网络配额信息
+请求类型： `POST`
+
+请求URL: `/v1.0/admin/update/tenant/<tenant_id>/neutron_quota`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| tenant_id|   String|  租户id|
+| token |   String|  用户认证token|
+
+POST请求参数（json类型）：
+
+```json
+{
+    "quota":{
+        "subnet":10,
+        "network":10,
+        "floatingip":50,
+        "security_group_rule":100,
+        "security_group":10,
+        "router":10,
+        "port":50
+    }
+}
+```
+
+返回数据：
+
+说明：返回租户配额信息
+
+```json
+{
+    "quota":{
+        "subnet":10,
+        "network":10,
+        "floatingip":50,
+        "security_group_rule":100,
+        "security_group":10,
+        "router":10,
+        "port":50
+    }
 }
 ```
 
