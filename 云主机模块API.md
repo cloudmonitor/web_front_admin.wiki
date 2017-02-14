@@ -132,3 +132,86 @@ POST请求包含的数据格式为以下
 返回数据：202的正常状态码
 
 说明：为当前的虚拟主机创建快照
+
+#### 获取虚拟机控制台URL的api
+请求类型： `POST`
+
+请求URL: `/v1.0/admin/get_vnc/<server_id>`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token|   string|  用户token|
+
+POST请求包含的数据格式为以下
+
+```json
+{
+    "os-getVNCConsole": {
+        "type": "novnc"
+    }
+}
+```
+
+返回数据：
+
+```json
+{"console": {"url": "http://controller:6080/vnc_auto.html?token=cd8fe0b5-8b4e-414b-bc83-bb9253f35032", "type": "novnc"}}
+```
+
+说明：返回数据中的url是控制台的url
+
+#### 将虚拟机软重启和硬重启
+请求类型： `POST`
+
+请求URL: `/v1.0/admin/admin_reboot/<server_id>`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token|   string|  用户token|
+
+POST请求包含的数据格式为以下
+
+```json
+{
+    "reboot" : {
+        "type" : "HARD"  #该为硬重启
+    }
+}
+
+{
+    "reboot" : {
+        "type" : "SOFT" # 软重启
+    }
+}
+```
+
+返回数据：202的正常状态码
+
+说明：将虚拟主机硬、软重启
+
+#### 根据虚拟机id将虚拟机进行终止
+请求类型： `POST`
+
+请求URL: `/v1.0/admin/admin_delete`
+
+URL路径参数：
+
+| 名称   |     字段类型 |    说明|
+| :-------- | --------:| :------: |
+| token|   string|  用户token|
+
+POST请求包含的数据格式为以下
+
+```json
+
+{"servers_ids":["8a95521b-d649-4572-b4cc-c72e1104bcdf","7086c89d-239b-4a9d-b806-cb0d1ba02d69"]}
+```
+
+返回数据：
+{"8a95521b-d649-4572-b4cc-c72e1104bcdf": 204, "7086c89d-239b-4a9d-b806-cb0d1ba02d69": 204}
+
+说明：将虚拟主机进行终止
