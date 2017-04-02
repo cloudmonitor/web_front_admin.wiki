@@ -24,5 +24,13 @@ POST请求参数：
 {"name": "zhangshan"}
 ```
 
-
+```json
+{"username": "zhangshan"， # 用户名
+ "password":"123",  # 密码
+ "email":"123@qq.com", # 邮箱
+ "realname":"小强",  # 真实名字
+ "osname":"user01",  #　OpenStack 对应的用户名
+ "ospword":"user01",  # OpenStack 对应的密码
+}
+```
 
